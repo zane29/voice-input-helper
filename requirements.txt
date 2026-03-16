@@ -1,0 +1,6 @@
+funasr
+sounddevice
+numpy
+pynput
+pyperclip
+pyautogui
